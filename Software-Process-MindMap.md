@@ -1,0 +1,1 @@
+![MindMap SofwareProcess](https://i.ibb.co/k50WTqD/Software-Process-Mind-Map.png)
