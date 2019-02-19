@@ -3,7 +3,7 @@
 
 High abstract requirements
 
-## SRS
+## System
 
 More precise and detalled
 
@@ -48,3 +48,13 @@ Metrics is a form to measure the quality, for have standars
 
 # Requirements Engineering Process
 RE is an iterative activity in which these processes are interleaved
+
+![RE Spiral View](https://raw.githubusercontent.com/RequirementEngineering/ch-re-JorgeLozoya169868/master/fig/RE%20spiral%20process.PNG)
+
+# Requirements Elicitation
+
+Application domain, like carpenter domain, finanze domain, hospital domain
+
+I want to do a Booking for the library, user can booking room in the library
+
+![Elicitation and analysis process](https://raw.githubusercontent.com/RequirementEngineering/ch-re-JorgeLozoya169868/master/fig/Req%20Elicitation.PNG)
